@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style4.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="logo">
+        <div class="logo-icon"><img src="./img/Logo.png" alt="logo" /></div>
+      </div>
+      <button class="close-btn" aria-label="Fechar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </header>
+
+    <div class="progress-steps" aria-label="Progresso: passo 1 de 4">
+      <a href="" class="step active"></a>
+      <a href="" class="step"></a>
+      <a href="" class="step"></a>
+    </div>
+    <main class="registration-main">
+      <section class="intro-section" aria-labelledby="title">
+        <div class="content">
+          <h1 id="title">Profile info</h1>
+          <p>
+            Fill in the registration data. It will take a couple of minutes. All
+            you need is a phone number and e-mail.
+          </p>
+
+          <label class="agree"> ✅I agree with <a href="#">Terms of use</a> </label>
+        </div>
+      </section>
+      <section class="meio">
+        <h2 id="data">Personal data</h2>
+        <p>Specify exactly as in your passport</p>
+        <div class="fazer">
+        <label>First name:</label>
+        <input type="text" name="fname" placeholder="Alexander" required />
+        <label>Second name:</label>
+        <input type="text" name="sname" placeholder="Smith" required />
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required />
+        <label>Place of Birth:</label>
+        <select name="birthplace" required>
+          <option value="">Select...</option>
+          <option>New York, USA</option>
+          <option>Los Angeles, USA</option>
+          <option>Chicago, USA</option>
+        </select></div>
+      </section>
+      <fieldset>
+        <label>12345678</label>
+        <input type="text" name="itin" placeholder="✓Your ITIN" required />
+      </fieldset>
+      <button type="submit" class="final">Go Next →</button>
+    </main>
+  </body>
+</html>
