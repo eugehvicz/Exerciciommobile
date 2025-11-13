@@ -1,0 +1,259 @@
+
+:root {
+    --primary-blue: #4a69e2;
+    --logo-bg: #c4cfff;
+    --text-primary: #222;
+    --text-secondary: #666;
+    --border-color: #ddd;
+    --white: #fff;
+    --gray-medium: #e0e0e0;
+    --bg-desktop: #fafafa; 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: "Poppins", "Roboto", sans-serif;
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center; 
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    width: 100%;;
+    max-width: 500px; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: var(--text-primary);
+    font-size: 16px;
+}
+.logo-icon {
+    width: 28px;
+    height: 28px;
+    background-color: var(--logo-bg);
+    color: var(--primary-blue);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.close-btn {
+    background: none;
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    font-size: 32px;
+    color: #aaa;
+    cursor: pointer;
+    line-height: 1;
+}
+
+
+.registration-main {
+    width: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 24px; 
+}
+
+.progress-steps {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 32px;
+    width: 100%;
+    max-width: 420px; 
+}
+.step {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--gray-medium);
+}
+
+.step.active {
+    background-color: var(--primary-blue);
+}
+
+
+.intro-section {
+    padding-bottom: 24px;
+    text-align: center;
+    width: 100%;
+    max-width: 420px; 
+}
+.intro-section h1 {
+    color: var(--text-primary);
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.intro-section p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+.meio {
+  
+    border-radius: 10px;
+    border: 1px solid #e2e4e5;
+    width: 100%; 
+    max-width: 420px;
+    margin-bottom: 40px; 
+}
+
+.meio h2 {
+    color: var(--text-primary);
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.meio p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.fazer {
+    display: flex;
+    flex-direction: column;
+}
+.fazer label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+
+.fazer input,
+.fazer select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color); 
+    border-radius: 6px;
+    background-color: var(--white);
+}
+
+
+.dois {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+}
+.dois .junto {
+    flex: 1;
+}
+
+
+.final {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 24px 0 0; 
+    background-color: var(--primary-blue);
+    color: var(--white);
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.final:hover {
+    background-color: #3a55c9;
+}
+
+
+@media (min-width: 768px) {
+   
+    body {
+        background-color: var(--bg-desktop);
+        justify-content: center; 
+        padding-top: 0; 
+    }
+
+    .registration-main {
+        padding: 0; 
+        max-width: 500px; 
+        margin-top: 20px;
+    }
+    
+  
+    .progress-steps {
+        max-width: 500px; 
+    }
+
+   
+    .intro-section {
+        text-align: center;
+        padding: 0;
+        margin-bottom: 30px;
+        max-width: 500px;}
+    .intro-section h1 {
+        font-size: 32px;
+    }
+    
+    
+    .page-header {
+        max-width: 500px; 
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .meio {
+        width: 100%;
+        max-width: 500px; 
+        
+        margin: 0 0 40px 0; 
+        padding: 40px 30px 45px;
+    }
+
+    .dois {
+        flex-direction: row; 
+        gap: 20px; }
+
+  
+    .final {
+        font-size: 16px;
+        padding: 12px 0;
+    }
+}

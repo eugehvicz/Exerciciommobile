@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style6.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+</head>
+<body>
+    <header class="page-header">
+      <div class="logo">
+        <div class="logo-icon"><img src="./img/Logo.png" alt="logo" /></div>
+      </div>
+      <button class="close-btn" aria-label="Fechar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </header>
+
+    <div class="progress-steps" aria-label="Progresso: passo 1 de 4">
+      <a href="index4.html" class="step active"></a>
+      <a href="index5.html" class="step active"></a>
+      <a href="index6.html" class="step active"></a>
+    </div>
+    <main class="registration-main">
+      <section class="intro-section" aria-labelledby="title">
+        <div class="content">
+          <h1 id="title">Profile info</h1>
+          <p>
+           Fill in the data for profile. It will take a couple of minutes. You only need a passport
+          </p>
+        </div>
+      </section>
+       <section class="meio">
+        <h2 id="data">Delivery address</h2>
+        <p>Used for shipping orders</p>
+        <div class="fazer">
+        <label>Address</label>
+        <input type="text" name="fname" placeholder="47 W 13th St" required />
+        <label>City</label>
+        <select name="birthplace" required>
+          <option value="">New York</option>
+          <option>Guadalajara</option>
+          <option>Toronto</option>
+        </select>           
+        <div class="dois">
+  <div class="junto">
+    <label>Country</label>
+    <select required>
+      <option value="">USA</option>
+      <option>Mexico</option>
+      <option>Canada</option>
+    </select>
+  </div>
+  <div class="junto">
+    <label>Zip code</label>
+    <input type="text" placeholder="10011" required />
+  </div>
+</div>
+      </section>
+   
+      </fieldset>
+     <button type="submit" class="final">✓Save</button>
+      
+</body>
+</html>
